@@ -289,6 +289,11 @@ const ptype ptypes[] = {
 		.gpt_guid = "\x28\xE7\xA1\xE2\xE3\x32\xD6\x11\xA6\x82\x7B\x03\xA0\x00\x00\x00",
 		.mbr_code = 0,
 	}, {
+		.code = 0xea00, // XBOOTLDR
+		.name = "Linux extended boot",
+		.gpt_guid = "\xbc\x13\xc2\xff\x59\xe6\x42\x62\xa3\x52\xb2\x75\xfd\x6f\x71\x72",
+		.mbr_code = 0,
+	}, {
 		.code = 0x0005,
 		.name = "DOS extended",
 		.gpt_guid = {0},
