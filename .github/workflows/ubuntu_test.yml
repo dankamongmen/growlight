@@ -38,7 +38,7 @@ jobs:
             doctest-dev \
             pandoc
 
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v6
 
       - name: cmake
         run: |
